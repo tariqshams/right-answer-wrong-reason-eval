@@ -1,7 +1,7 @@
 [project]
 name = "right-answer-wrong-reason-eval"
 version = "0.1.0"
-description = "Add your description here"
+description = "This project studies whether open weight reasoning models can produce correct answers while relying on misleading or shortcut based reasoning."
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = []
