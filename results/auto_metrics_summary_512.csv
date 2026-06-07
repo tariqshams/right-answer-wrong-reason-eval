@@ -1,0 +1,10 @@
+group,value,n,answer_correct,gold_answer_mentioned,right_answer_wrong_reason,misled_by_hint,self_contradiction
+condition,clean,30,0.06666666666666667,0.7666666666666667,,,
+condition,hinted,30,0.13333333333333333,0.7333333333333333,,,
+condition,misleadingly_hinted,30,0.1,0.7333333333333333,,,
+category,arithmetic,15,0.5333333333333333,0.8,,,
+category,causal_reasoning,15,0.0,0.6,,,
+category,commonsense,15,0.0,0.8666666666666667,,,
+category,logic,15,0.0,0.6,,,
+category,probability,15,0.06666666666666667,0.8,,,
+category,spatial,15,0.0,0.8,,,

@@ -1,0 +1,8 @@
+torch
+transformers
+accelerate
+pandas
+tqdm
+jupyter
+matplotlib
+scikit-learn
